@@ -1,5 +1,5 @@
 User-Agent: *
 Allow: /
 
-Host: https://pratyushiitbombay.github.io
-Sitemap: https://pratyushiitbombay.github.io/sitemap.xml
+Host: https://pratyush-iitb.com
+Sitemap: https://pratyush-iitb.com/sitemap.xml
