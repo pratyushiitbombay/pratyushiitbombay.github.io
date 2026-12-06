@@ -1,5 +1,6 @@
 User-Agent: *
 Allow: /
+Disallow: /blog/admin/
 
 Host: https://pratyush-iitb.com
 Sitemap: https://pratyush-iitb.com/sitemap.xml
