@@ -5,6 +5,6 @@
 :HL["/_next/static/chunks/3k7a9mv5n26kr.css","style"]
 :HL["/_next/static/chunks/1oofm6q1ympfn.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
-2:[["children",{"s":{"n":"slug","t":"d","k":"_","s":["admin"]},"h":65632,"c":"$Q3"}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"nps-beyond-the-score","s":["admin","feed.xml"]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"blog","h":131168,"c":"$Q2"}]]
-0:{"b":"0z3-VhhMIGxkMdS4aioCJ","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"BNxJf7lLb_Rt-IjU9xV0K","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}

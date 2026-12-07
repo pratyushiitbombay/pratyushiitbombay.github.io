@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Blog · Pratyush</title>
+    <link>https://pratyush-iitb.com/blog/</link>
+    <description>What I'm building, what I learned, and ideas I'm turning over.</description>
+    <language>en</language>
+    <atom:link href="https://pratyush-iitb.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Beyond the score: 11 principles for getting real value from NPS</title>
+      <link>https://pratyush-iitb.com/blog/nps-beyond-the-score/</link>
+      <guid isPermaLink="true">https://pratyush-iitb.com/blog/nps-beyond-the-score/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Net Promoter Score is more than a number. Eleven principles for turning it into insight, better products and loyal customers.</description>
+      <content:encoded><![CDATA[<p><em>First written in 2024.</em></p>
+<p>In today&#39;s fiercely competitive business landscape, Net Promoter Score (NPS) has gained prominence as a forward-looking indicator and a metric to gauge customer loyalty and satisfaction. However, the true value of NPS goes far beyond simple numerical scores.</p>
+<p>Let&#39;s explore 11 principles for how NPS can revolutionise the way businesses approach customer experience, providing invaluable insights and facilitating growth.</p>
+<h2>1. Value is in the distribution, not just the average score</h2>
+<p>While the NPS score itself is valuable, its distribution among promoters, passives and detractors offers richer insights. Focusing on converting passive customers into promoters rather than detractors, and addressing their concerns, can lead to a significant boost in customer loyalty and advocacy.</p>
+<h2>2. Identify areas of love and hate</h2>
+<p>NPS serves as a powerful tool to uncover what aspects of your product or service customers love or hate. Leveraging positive feedback for marketing campaigns can help amplify your strengths. Similarly, addressing areas of concern can lead to product or service improvements and enhanced customer satisfaction.</p>
+<h2>3. Remove biases through objective feedback</h2>
+<p>Companies can be surprised to find that perceived strengths might actually be weaknesses. NPS helps eliminate team biases by providing a fresh, unbiased perspective that can drive meaningful change.</p>
+<h2>4. Tailored, actionable insights</h2>
+<p>NPS enables companies to understand what matters most to customers. For instance, an e-commerce company discovering that delivery time carries the highest weightage can drive efforts to improve this specific aspect, resulting in increased customer satisfaction.</p>
+<h2>5. Delight customers by listening</h2>
+<p>NPS encourages businesses to actively listen to their customers. By acting on the advice, companies can swiftly address pain points and create space for continuous improvement, ultimately converting more customers into promoters.</p>
+<h2>6. Easy comparability and benchmarking</h2>
+<p>NPS provides an objective parameter for comparison with similar companies, making it easier for external stakeholders such as investors and employees to benchmark performance. This can eventually lead to the adoption of the best industry standards and practices.</p>
+<h2>7. Contextualise the score</h2>
+<p>A high or low NPS score requires context to be truly meaningful. Understanding variables like company size, employee strength, product and geographic presence is essential for accurate interpretation and comparison of scores.</p>
+<h2>8. An outside-in perspective</h2>
+<p>An external, unbiased perspective on the company&#39;s customer experience is often more readily accepted by investors and stakeholders, fostering a culture of continuous improvement.</p>
+<h2>9. Infrastructure matters as much as intent</h2>
+<p>Establishing robust channels for customers to engage and provide their feedback is essential. It helps create a feedback loop that facilitates seamless communication and enhances overall customer participation and satisfaction.</p>
+<h2>10. Directional focus</h2>
+<p>Teams working on customer feedback should relay the information to the dedicated functions for further analysis and process or product correction that can drive sustained improvements. This cyclic process of collection, analysis and distribution will help cultivate customer obsession and foster loyalty.</p>
+<h2>11. A source of value creation</h2>
+<p>NPS isn&#39;t limited to capturing feedback; it extends to enhancing both products and services. By channelling insights from the feedback into product development and service enhancements, companies can create tangible value for their customers.</p>
+<hr>
+<p>Net Promoter Score transcends being just a numerical metric. Its ability to provide actionable insights, drive improvements and facilitate informed decision-making makes it an indispensable tool for modern businesses.</p>
+]]></content:encoded>
+      <category>strategy</category>
+      <category>customer experience</category>
+    </item>
+  </channel>
+</rss>
