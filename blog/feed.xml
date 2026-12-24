@@ -3,15 +3,63 @@
   <channel>
     <title>Blog · Pratyush</title>
     <link>https://pratyush-iitb.com/blog/</link>
-    <description>What I'm building, what I learned, and ideas I'm turning over.</description>
+    <description>What I’m building, what I learned, and ideas I’m turning over.</description>
     <language>en</language>
     <atom:link href="https://pratyush-iitb.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Why I built Lapsight: my workouts, on my screen, on my terms</title>
+      <link>https://pratyush-iitb.com/blog/building-lapsight/</link>
+      <guid isPermaLink="true">https://pratyush-iitb.com/blog/building-lapsight/</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>My runs were stuck in phone apps and behind a paywall, so I built a private desktop view for any watch. What it does, the choices behind it, and what's next.</description>
+      <content:encoded><![CDATA[<p>I wear an Amazfit Balance 3, and I like looking at my workouts properly: the route, how my heart rate moved, where I slowed down. But my workouts were scattered across my watch app and Strava, and both were built for a phone screen. When Strava put more of its features behind a paywall, I stopped waiting for someone else to fix it and built my own view instead.</p>
+<p>That&#39;s <a href="https://lapsight.pratyush-iitb.com/" target="_blank" rel="noopener">Lapsight</a>: a free web app that opens a workout file from any watch and turns it into something worth looking at.</p>
+<h2>What it does</h2>
+<p>You drop in a workout file, and Lapsight shows you:</p>
+<ul>
+<li><strong>The story of the workout:</strong> a headline and one sentence built from the data (how it started, the longest stop, how it finished), then the workout split into three chapters, like <em>Easing in</em>, <em>Finding the rhythm</em> and <em>The kick</em>.</li>
+<li><strong>A route map</strong> coloured by pace, heart rate or elevation.</li>
+<li><strong>Linked charts:</strong> hover over the heart-rate chart and a marker moves on every other chart and on the map at the same moment.</li>
+<li><strong>Splits per km, heart-rate zones and training effect,</strong> when the watch saved them.</li>
+<li><strong>A story card:</strong> a phone-sized image with your route on a real map and the numbers that matter, ready to share.</li>
+<li><strong>Compare two workouts</strong> side by side, with the better number marked.</li>
+</ul>
+<p>It opens <code>.fit</code> files from Garmin, Coros, Wahoo, Suunto and Amazfit/Zepp, plus <code>.gpx</code> and <code>.tcx</code> from Strava, Komoot and others, even a zipped Strava export.</p>
+<h2>Three choices that shaped it</h2>
+<h3>1. Nothing leaves your device</h3>
+<p>Workout files are personal. A GPS route usually starts and ends at your front door. So Lapsight has no account and no upload: the file is read inside your browser, and saved workouts stay on your laptop or phone. You can install it like an app, and it works offline.</p>
+<p>This was a product decision before it was a technical one. &quot;Private&quot; isn&#39;t a feature you can add later; it decides how everything else is built.</p>
+<h3>2. Workouts should arrive by themselves</h3>
+<p>Opening files by hand gets old quickly. My first plan was to connect Strava, but its API now needs a paid subscription. I switched to <a href="https://intervals.icu" target="_blank" rel="noopener">intervals.icu</a>, a free service my watch app already syncs to, and which keeps the original watch file. Now Lapsight fetches new workouts every time I open it. Your browser talks to intervals.icu directly, so there&#39;s still no server of mine in the middle.</p>
+<p>When I connected my own account, all 31 of my workouts came in with the right names, dates and distances, and no duplicates.</p>
+<h3>3. A story, not just numbers</h3>
+<p>Most fitness apps show you a wall of numbers. I wanted Lapsight to say what happened in plain words first, then show the detail for anyone who wants it. So every number tile gets a small comparison (&quot;≈ 13 laps of a running track&quot;), and the most impressive insight of the workout is shown large as the highlight.</p>
+<h2>How it came together</h2>
+<p>I started on November 14 with one real file from my watch: a short speed walk. Two days later Lapsight was online. A week after that it had its own look (earthy &quot;Forest Trail&quot; colours and an animated logo), workouts that sync by themselves, and a start page that welcomes you back with your latest workout.</p>
+<p>I’m a product person, not a full-time developer, so I built Lapsight with an AI coding assistant. I decided what to build and how it should feel, the assistant wrote most of the code, and I tested every step on my own workouts.</p>
+<h2>What I learned</h2>
+<ul>
+<li><strong>Start from one real file, not a spec.</strong> That first speed walk caught problems no plan would have, like a bogus first altitude reading that would have added fake climbing.</li>
+<li><strong>Free and open beats big and closed.</strong> The best way to get my data turned out to be a small, open service, not the biggest platform.</li>
+<li><strong>Privacy is simpler, not harder.</strong> With no server and no accounts, there&#39;s nothing to secure, store or pay for.</li>
+<li><strong>Ship small, then improve weekly.</strong> Lapsight was online two days after I started, and every week after that it got better because I used it myself.</li>
+</ul>
+<h2>What&#39;s next</h2>
+<ul>
+<li><strong>Share to Lapsight:</strong> on Android, share a workout from the watch app and Lapsight opens it in one tap.</li>
+<li><strong>Better comparisons:</strong> two routes on one map, with their charts overlaid.</li>
+</ul>
+<p><a href="https://lapsight.pratyush-iitb.com/" target="_blank" rel="noopener">Try Lapsight</a> with the sample run, or with your own file. It&#39;s free, it needs no account, and your workouts never leave your device. If you try it, I&#39;d love to hear what you think in the comments below.</p>
+]]></content:encoded>
+      <category>building</category>
+      <category>product</category>
+    </item>
     <item>
       <title>Beyond the score: 11 principles for getting real value from NPS</title>
       <link>https://pratyush-iitb.com/blog/nps-beyond-the-score/</link>
       <guid isPermaLink="true">https://pratyush-iitb.com/blog/nps-beyond-the-score/</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 18 Jul 2024 00:00:00 GMT</pubDate>
       <description>Net Promoter Score is more than a number. Eleven principles for turning it into insight, better products and loyal customers.</description>
       <content:encoded><![CDATA[<p><em>First published in July 2024 on <a href="https://pratyushiitb.wordpress.com/2024/07/18/see-more-through-nps/" target="_blank" rel="noopener">my old blog</a>.</em></p>
 <p>In today&#39;s fiercely competitive business landscape, Net Promoter Score (NPS) has gained prominence as a forward-looking indicator and a metric to gauge customer loyalty and satisfaction. However, the true value of NPS goes far beyond simple numerical scores.</p>
