@@ -2,9 +2,9 @@
 :HL["/_next/static/media/237858b39a32779d-s.p.2cyn07wtgehh0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/53897e768d329f66-s.p.3t6q91iet4nsy.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/7b31a4e1fb674cc8-s.p.385rfkxtip25a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/chunks/24hpvsleetllb.css","style"]
+:HL["/_next/static/chunks/20-pdz1ru0uca.css","style"]
 :HL["/_next/static/chunks/1oofm6q1ympfn.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"nps-beyond-the-score","s":["admin","feed.xml"]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"blog","h":131168,"c":"$Q2"}]]
-0:{"b":"UnL2aSHoeDu5Vf3fLjYlI","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"6Ws0O8tZDjRd1OJhOeRsQ","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
